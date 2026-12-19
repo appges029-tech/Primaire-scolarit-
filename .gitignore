@@ -1,0 +1,28 @@
+.dart_tool/
+build/
+*.db
+*.db-*
+*.xlsx
+*.apk
+*.zip
+__pycache__/
+
+# Données, sauvegardes, clés et secrets locaux
+*.db.*
+*.psb
+*.jks
+*.keystore
+key.properties
+*.p12
+*.pfx
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.boma
+
+# Experimental Vercel Android build
+vercel-apk/
+.vercel/
